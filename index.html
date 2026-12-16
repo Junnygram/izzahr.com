@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nizzah Rodriguez — Animator, Game Artist, Designer</title>
+    <meta
+      name="description"
+      content="Portfolio of Nizzah Rodriguez, a 3D character animator, game artist, and designer studying at George Brown Polytechnic and AnimSchool."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Outfit:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      html, body { background: #070605; }
+    </style>
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="cursor" aria-hidden="true"></div>
+
+    <div class="loader" id="loader">
+      <p class="loader-kicker">Portfolio</p>
+      <p class="loader-title" id="loaderTitle">Nizzah Rodriguez</p>
+      <div class="loader-bar"><span id="loaderBar"></span></div>
+    </div>
+
+    <header class="nav">
+      <a class="nav-mark" href="#top">Nizzah Rodriguez</a>
+      <nav class="nav-links">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#vale">The Vale</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <video
+          id="heroFilm"
+          class="hero-film"
+          src="/vale.mp4"
+          poster="/frames/t8.jpg"
+          muted
+          loop
+          playsinline
+          autoplay
+        ></video>
+        <div class="reel-shade"></div>
+        <div class="hero-copy">
+          <p class="kicker">3D character animator</p>
+          <h1>Nizzah <em>Rodriguez</em></h1>
+          <p class="deck">Game artist and designer. Character movement, worlds, and the pictures that introduce them.</p>
+          <a class="hero-go" href="#work">Selected work</a>
+        </div>
+      </section>
+
+      <section class="work" id="work">
+        <p class="kicker">Selected work</p>
+        <a class="feature" href="#vale">
+          <figure>
+            <img src="/frames/t26.jpg" alt="A stone path leads to the temple in The Ancient Vale." />
+          </figure>
+          <div class="feature-copy">
+            <p class="index">Featured · Level Art 1</p>
+            <h2>The Ancient Vale</h2>
+            <p>An environment cinematic in Unreal Engine 5. Storytelling, composition, light, and weather, cut together as a minute you can scroll.</p>
+            <span class="hero-go">Open the case study</span>
+          </div>
+        </a>
+
+        <div class="lanes">
+          <article>
+            <p class="kicker">AnimSchool</p>
+            <h3>Animation</h3>
+            <ul>
+              <li><span>Character Performance</span><em>Class 5 · Game</em></li>
+              <li><span>Body Acting</span><em>Class 5 · Feature</em></li>
+              <li><span>Body Mechanics</span><em>Class 4 · Feature</em></li>
+              <li><span>Body Mechanics</span><em>Class 3</em></li>
+              <li><span>Animating Characters</span><em>Class 2</em></li>
+              <li><span>Introduction to 3D</span><em>Class 1</em></li>
+            </ul>
+          </article>
+          <article>
+            <p class="kicker">George Brown · Game Art</p>
+            <h3>Worlds</h3>
+            <ul>
+              <li><span>The Ancient Vale</span><em>Level art</em></li>
+              <li><span>Concept Art</span><em>Assignments</em></li>
+              <li><span>Character Iteration</span><em>Design studies</em></li>
+              <li><span>Top Down 2D Game</span><em>Playable space</em></li>
+              <li><span>Environments</span><em>World building</em></li>
+              <li><span>Motion Capture</span><em>Mocap 1</em></li>
+            </ul>
+          </article>
+          <article>
+            <p class="kicker">Practice</p>
+            <h3>Design</h3>
+            <ul>
+              <li><span>Motion Graphics</span><em>Moving type</em></li>
+              <li><span>Social Media</span><em>Campaigns</em></li>
+              <li><span>Illustration</span><em>Drawn work</em></li>
+              <li><span>Editorial</span><em>Layout</em></li>
+              <li><span>Packaging</span><em>Objects</em></li>
+              <li><span>Information Design</span><em>Systems</em></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <p class="kicker">About</p>
+        <h2 class="manifesto-line" id="lineAbout">Art first. Then the characters started moving.</h2>
+        <div class="about-grid">
+          <p>
+            I've always had a passion for art and creating, which led me to an Advanced Diploma in Graphic Design at George Brown College, graduating in 2019. Over time that interest grew past graphic design and into game art and 3D animation.
+          </p>
+          <p>
+            I'm in my second year of the Game Art program at George Brown, on the animation track, and studying 3D character animation at AnimSchool. I love character movement, storytelling, and finding ways to bring characters to life.
+          </p>
+          <p>
+            I'm pushing the work toward a career in games. More learning, more environments, more performance.
+          </p>
+        </div>
+      </section>
+
+      <section class="case-intro" id="vale">
+        <p class="kicker">Case study</p>
+        <h2>The Ancient Vale</h2>
+        <p class="prose">Level Art 1 at George Brown Polytechnic. Scroll the cut. The minute is the project.</p>
+      </section>
+
+      <section class="reel" id="reel">
+        <div class="reel-stage">
+          <video
+            id="film"
+            class="film"
+            src="/vale.mp4"
+            poster="/frames/t1.jpg"
+            muted
+            playsinline
+            preload="auto"
+          ></video>
+          <div class="reel-shade"></div>
+          <div class="letterbox top"></div>
+          <div class="letterbox bottom"></div>
+
+          <p class="reel-side">Scroll</p>
+
+          <div class="reel-title" id="reelTitle">
+            <p class="kicker">George Brown Polytechnic · Level Art 1</p>
+            <h1>The Ancient <em>Vale</em></h1>
+            <p class="deck">An environment cinematic, built in Unreal&nbsp;Engine&nbsp;5.</p>
+          </div>
+
+          <div class="reel-hud">
+            <button class="sound" id="watch" type="button">Watch with sound</button>
+            <p class="chapter" id="chapter">The silk</p>
+            <p class="timecode" id="timecode">00:00</p>
+          </div>
+          <div class="rail"><span id="rail"></span></div>
+        </div>
+      </section>
+
+      <section class="manifesto" id="manifesto">
+        <p class="kicker">What the level is doing</p>
+        <h2 class="manifesto-line" id="lineA">A path, a court, a temple.</h2>
+        <h2 class="manifesto-line" id="lineB">Then the mountain closes in.</h2>
+        <p class="prose">
+          Created in Unreal Engine 5, this project gave Nizzah the chance to learn the engine
+          while exploring environment storytelling, composition, lighting, and atmosphere.
+          Every banner, stone, and shaft of sun is there to move you toward the doors.
+        </p>
+      </section>
+
+      <section class="craft" id="craft">
+        <div class="craft-pin">
+          <header class="craft-label">
+            <p class="kicker">Inside the minute</p>
+            <p>Four decisions the camera keeps making.</p>
+          </header>
+          <div class="craft-track" id="craftTrack">
+            <article class="panel">
+              <figure>
+                <img src="/frames/t8.jpg" alt="Aerial view of a temple on a grassy island in the mist, with a red torii gate on the path." />
+              </figure>
+              <div class="panel-copy">
+                <p class="index">01</p>
+                <h3>Storytelling</h3>
+                <p>The island is the whole sentence. Gate, path, court, temple. You understand the place before you land.</p>
+              </div>
+            </article>
+            <article class="panel">
+              <figure>
+                <img src="/frames/t26.jpg" alt="A stone path leads to a multi-tier temple framed by red banners and snowy mountains." />
+              </figure>
+              <div class="panel-copy">
+                <p class="index">02</p>
+                <h3>Composition</h3>
+                <p>The road is a ruler. Pillars and banners repeat until the roof is the only thing left to look at.</p>
+              </div>
+            </article>
+            <article class="panel">
+              <figure>
+                <img src="/vale-poster.jpg" alt="Torn banners in the foreground, backlit by a warm sky." />
+              </figure>
+              <div class="panel-copy">
+                <p class="index">03</p>
+                <h3>Atmosphere</h3>
+                <p>Silk in the lens. Dust in the sun. The close-up makes the wide shots feel like weather, not a set.</p>
+              </div>
+            </article>
+            <article class="panel">
+              <figure>
+                <img src="/frames/t58.jpg" alt="Title card reading The Ancient Vale by Nizzah Rodriguez, over the temple steps with two figures in the court." />
+              </figure>
+              <div class="panel-copy">
+                <p class="index">04</p>
+                <h3>The hold</h3>
+                <p>The last frame waits. Two figures, the steps, her name. The environment gets the credit line.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="credits" id="credits">
+        <p class="kicker">How it was built</p>
+        <ul class="credit-list">
+          <li><span>Engine</span><strong>Unreal Engine 5</strong></li>
+          <li><span>World &amp; motion</span><strong>Fab assets</strong></li>
+          <li><span>Sound</span><strong>itch.io</strong></li>
+          <li><span>Course</span><strong>Level Art 1</strong></li>
+          <li><span>School</span><strong>George Brown Polytechnic</strong></li>
+          <li><span>Guidance</span><strong>Billy Matijunis</strong></li>
+        </ul>
+        <p class="thanks">
+          With thanks to Billy Matijunis for the class, the notes, and the push.
+          Level II is next.
+        </p>
+      </section>
+
+      <section class="experience" id="experience">
+        <p class="kicker">Experience</p>
+        <h2>Design, before the animation desk.</h2>
+        <ul class="credit-list">
+          <li><span>Now</span><strong>Game Art, animation track</strong></li>
+          <li><span>School</span><strong>AnimSchool · character animation</strong></li>
+          <li><span>2019</span><strong>Graphic Design diploma</strong></li>
+          <li><span>Studio</span><strong>Princess Buds</strong></li>
+          <li><span>Studio</span><strong>Stash &amp; Co.</strong></li>
+          <li><span>Floor</span><strong>Tito Leo’s BBQ</strong></li>
+          <li><span>Print</span><strong>Maila’s Print Shop</strong></li>
+        </ul>
+        <p class="thanks">
+          Roles across graphic design, social, marketing, layout, and print.
+          George Brown College for the diploma and the Game Art program.
+        </p>
+      </section>
+
+      <section class="visit" id="contact">
+        <p class="kicker">Contact</p>
+        <h2>Let’s make the next one.</h2>
+        <p class="prose">
+          Open to games, animation, and visual storytelling.
+        </p>
+        <div class="visit-links">
+          <a href="mailto:NizzahLR@gmail.com">NizzahLR@gmail.com</a>
+          <a href="https://www.linkedin.com/in/nizzah-rodriguez">LinkedIn</a>
+          <a href="https://www.instagram.com/nihzza">Instagram</a>
+          <a href="tel:+14167078939">(416) 707-8939</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="colophon">
+      <p>Nizzah Rodriguez · portfolio</p>
+      <p>
+        <a href="https://nizzahr.com/">Earlier site</a>
+        ·
+        <a href="https://nizzahr.com/animschool">AnimSchool</a>
+        ·
+        <a href="https://nizzahr.com/gbc---game-art">Game Art</a>
+        ·
+        <a href="https://nizzahr.com/resume">Resume</a>
+      </p>
+    </footer>
+
+    <dialog class="cinema" id="cinema">
+      <div class="cinema-frame">
+        <video id="cinemaFilm" controls playsinline poster="/frames/t58.jpg"></video>
+        <button class="cinema-close" id="cinemaClose" type="button">Close</button>
+      </div>
+    </dialog>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
