@@ -319,7 +319,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
   justify-content: space-between;
   gap: 16px;
 }
-.sound, .cinema-close, .text-link {
+.text-link {
   font-family: var(--sans);
   font-size: 12px;
   letter-spacing: 0.18em;
@@ -528,23 +528,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
 }
 .colophon p { margin: 0; }
 .colophon a { color: inherit; }
-
-.cinema {
-  width: min(1100px, 94vw);
-  padding: 0;
-  border: 0;
-  outline: none;
-  background: transparent;
-  color: var(--paper);
-}
-.cinema::backdrop { background: rgba(0,0,0,.86); }
-.cinema-frame { position: relative; }
-.cinema video { width: 100%; height: auto; background: #000; }
-.cinema-close {
-  position: absolute;
-  top: 12px;
-  right: 12px;
-}
 
 @media (max-width: 860px) {
   .nav { align-items: flex-start; }

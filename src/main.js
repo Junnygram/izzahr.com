@@ -14,8 +14,6 @@ const rail = document.querySelector("#rail");
 const title = document.querySelector("#reelTitle");
 const loader = document.querySelector("#loader");
 const loaderBar = document.querySelector("#loaderBar");
-const cinema = document.querySelector("#cinema");
-const cinemaFilm = document.querySelector("#cinemaFilm");
 const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const OPEN_AT = 8;
@@ -59,10 +57,9 @@ if (lenis) {
 }
 
 let targetTime = 0;
-let cinemaOpen = false;
 
 function seekFilm() {
-  if (cinemaOpen || !film.duration || film.readyState < 1) return;
+  if (!film.duration || film.readyState < 1) return;
   const delta = targetTime - film.currentTime;
   if (Math.abs(delta) > 0.045) {
     film.currentTime = targetTime;
@@ -222,33 +219,6 @@ film.addEventListener("loadeddata", () => {
   film.currentTime = OPEN_AT;
   paintHud(0);
   ScrollTrigger.refresh();
-});
-
-document.querySelector("#watch").addEventListener("click", () => {
-  cinemaOpen = true;
-  cinemaFilm.src = film.currentSrc || "/vale.mp4";
-  const atEnd = film.duration && film.currentTime > film.duration - 1.2;
-  cinemaFilm.currentTime = atEnd ? OPEN_AT : film.currentTime || OPEN_AT;
-  cinema.showModal();
-  lenis?.stop();
-  cinemaFilm.play().catch(() => {});
-});
-
-function closeCinema() {
-  cinemaFilm.pause();
-  cinema.close();
-  cinemaOpen = false;
-  lenis?.start();
-  if (film.duration) film.currentTime = targetTime;
-}
-
-document.querySelector("#cinemaClose").addEventListener("click", closeCinema);
-cinema.addEventListener("cancel", (event) => {
-  event.preventDefault();
-  closeCinema();
-});
-cinema.addEventListener("click", (event) => {
-  if (event.target === cinema) closeCinema();
 });
 
 boot();
